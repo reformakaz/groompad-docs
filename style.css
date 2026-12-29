@@ -1,5 +1,5 @@
-@font-face{font-family:"Baloo 2";src:url("assets/fonts/Baloo2.ttf") format("truetype");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Inter";src:url("assets/fonts/Inter.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Baloo 2";src:url("assets/fonts/Baloo2.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("assets/fonts/Inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 :root{--coral:#E86443;--coral-darkmode:#F27B5C;--coral-ink:#AC4027;--bg:#FAF6EF;--ink:#2B2926;--muted:#6D665E;--line:#E6DED2;--white:#FFFDFA;--dark:#292723;--display:"Baloo 2",sans-serif;--body:"Inter",sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:112px;background:var(--bg)}
