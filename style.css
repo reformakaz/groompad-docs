@@ -374,3 +374,72 @@ thead th.us{font-size:19px;white-space:nowrap}
 .pain-kicker{text-align:center;margin:0 0 20px}
 .pain-card .pain-fix{margin-top:12px;padding-top:12px;border-top:1px dashed rgba(232,100,67,.35);color:#B9472B;font-size:.92em}
 .pain-card .pain-fix strong{color:#E86443}
+
+/* Guides and footer links */
+.footer .footer-guides{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:30px}
+.footer .footer-guides h3{margin:0}
+.guide-hero{padding:28px 0 36px;border-bottom:1px solid var(--line)}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted);margin-bottom:28px}
+.breadcrumbs a:hover{color:var(--coral-ink);text-decoration:underline}
+.guide-hero-grid{display:grid;gap:36px;align-items:center}
+.guide-hero h1{font-size:clamp(40px,8vw,68px);line-height:1;letter-spacing:-.035em;margin:14px 0 22px;text-wrap:balance}
+.guide-hero h1 em{color:var(--coral-ink)}
+.guide-summary{font-size:18px;line-height:1.65;max-width:760px;background:var(--white);border-left:4px solid var(--coral);border-radius:0 16px 16px 0;padding:18px 20px}
+.guide-status{font-size:13px;color:var(--muted);margin-top:18px}
+.guide-visual{display:none;border-radius:32px;padding:36px 20px;align-items:center;justify-content:center}
+.guide-visual .phone{--pw:210px}
+.guide-hero .hero-actions{justify-content:flex-start}
+.guide{width:min(100% - 40px,960px);padding:16px 0 56px;font-size:17px;line-height:1.75}
+.guide h2{font-size:clamp(32px,4.5vw,44px);line-height:1.08;margin:52px 0 18px;text-wrap:balance}
+.guide h3{font-size:25px;line-height:1.15;margin:30px 0 10px}
+.guide p,.guide ul,.guide ol{margin:0 0 18px}
+.guide ul,.guide ol{padding-left:24px}
+.guide ul{list-style:disc}
+.guide ol{list-style:decimal}
+.guide li+li{margin-top:8px}
+.guide li::marker{color:var(--coral-ink)}
+.guide a{color:var(--coral-ink);text-decoration:underline;text-underline-offset:3px}
+.guide a:hover{color:var(--ink)}
+.guide p.guide-note{font-size:13px;line-height:1.6;color:var(--muted)}
+.guide-table{margin:26px 0 12px;width:100%}
+.guide-table table{font-size:14px;line-height:1.5}
+.guide-table th,.guide-table td{padding:14px 12px;vertical-align:top;overflow-wrap:break-word}
+.guide-table th:first-child{width:23%}
+.our-tag{display:inline-block;font-size:11px;line-height:1.4;font-weight:700;letter-spacing:.02em;color:var(--coral-ink);border:1px solid currentColor;border-radius:999px;padding:2px 8px;margin:4px 0 0;white-space:nowrap}
+.guide-faq summary h3{font-family:var(--body);font-size:17px;font-weight:650;line-height:1.4;letter-spacing:0;margin:0}
+.guide-faq summary::after{content:"+";font-size:22px;color:var(--coral-ink);line-height:1}
+.guide-faq details[open] summary::after{content:"−"}
+.guide .guide-faq details>p{padding:0 0 22px;margin:0;font-size:16px}
+.guide-cards{display:grid;gap:16px;margin-bottom:20px}
+.guide .guide-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:22px;color:var(--ink)}
+.guide .guide-card:hover{border-color:var(--coral)}
+.guide-card strong{font-family:var(--display);font-size:25px;line-height:1.1}
+.guide-card span{font-size:14px;line-height:1.6;color:var(--muted)}
+.guide-final{padding:0 0 64px}
+@media(max-width:767px){
+.footer .footer-guides{align-items:flex-start;flex-direction:column}
+.guide-summary{font-size:16px}
+.guide{font-size:16px}
+.guide-table table,.guide-table tbody,.guide-table tr,.guide-table th,.guide-table td{display:block;width:100%}
+.guide-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.guide-table tr{padding:14px 6px;border-bottom:1px solid #eee7dd}
+.guide-table tbody tr:last-child{border-bottom:0}
+.guide-table tr:has(.us){background:#fae9df}
+.guide-table th,.guide-table td{border:0;padding:5px 12px}
+.guide-table tbody th{font-size:17px;padding-bottom:8px}
+.guide-table th:first-child{width:100%}
+.guide-table td{display:grid;grid-template-columns:92px 1fr;gap:10px}
+.guide-table td::before{content:attr(data-label);font-weight:650;color:var(--ink)}
+}
+@media(min-width:768px){
+.guide-cards{grid-template-columns:1fr 1fr}
+}
+@media(min-width:1024px){
+.guide-hero{padding:32px 0 60px}
+.guide-hero-grid{grid-template-columns:minmax(0,1fr) 320px;gap:64px}
+.guide-visual{display:flex}
+.guide-summary{font-size:19px}
+}
+@media(max-width:767px){
+.guide-final .final h2{font-size:clamp(32px,10vw,40px);white-space:normal;line-height:1.05}
+}
