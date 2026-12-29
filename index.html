@@ -1,40 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GroomPad — Offline Dog Groomer CRM & Support</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1d1d1f; }
-    h1 { font-size: 2rem; margin-bottom: 0.4rem; }
-    .sub { color: #555; font-size: 1.1rem; margin-bottom: 2rem; }
-    .card { background: #f5f5f7; padding: 20px; border-radius: 12px; margin-bottom: 20px; }
-    a { color: #0066cc; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e5e7; font-size: 0.9rem; color: #666; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GroomPad: Dog Groomer CRM — Offline Pet Cards &amp; Schedule</title>
+<meta name="description" content="The 100% offline iPhone CRM and scheduler for solo and mobile dog groomers. Pet cards, before/after photos, schedules, and reminders — without the $60/mo salon software bloat.">
+<meta name="theme-color" content="#faf6ef">
+<link rel="canonical" href="https://groompad.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://groompad.app/">
+<meta property="og:title" content="GroomPad — The offline CRM built for mobile groomers">
+<meta property="og:description" content="Pet notes, photos, your schedule, and reminders in your pocket. No signal needed. No $60/mo bloat.">
+<meta property="og:image" content="assets/og.png">
+<meta property="og:site_name" content="GroomPad">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>GroomPad: Dog Groomer CRM</h1>
-  <p class="sub">100% offline client book, pet cards, and appointment scheduler built for solo &amp; mobile dog groomers.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<nav class="container nav" aria-label="Main navigation">
+<a class="brand" href="#top" aria-label="GroomPad home"><img src="assets/icon.png" width="40" height="40" alt=""><span>GroomPad</span></a>
+<div class="nav-links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<a class="btn btn-primary nav-cta" href="https://testflight.apple.com/join/J36fgDNC">Join the beta <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</nav>
+</header>
 
-  <div class="card">
-    <h2>Support</h2>
-    <p>Need help with iCloud sync, CSV export, or your GroomPad Pro subscription? Email us anytime:</p>
-    <p><strong>Email:</strong> <a href="mailto:support@reforma.kz">support@reforma.kz</a></p>
-    <p><strong>Response time:</strong> Within 1 business day.</p>
-  </div>
+<main id="main">
+<section class="hero" id="top">
+<div class="container hero-grid">
+<div class="hero-copy">
+<a class="eyebrow hero-pill" href="https://testflight.apple.com/join/J36fgDNC"><span class="dot"></span> Now in public beta on TestFlight <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<h1>The offline CRM<br>built for <em>mobile groomers.</em></h1>
+<p class="hero-sub">Pet notes, photos, your schedule, and reminders — all in your pocket. No signal needed. No $60/mo bloat. Just a simpler way to run your grooming business.</p>
+<div class="hero-actions">
+<a class="btn btn-primary btn-lg" href="https://testflight.apple.com/join/J36fgDNC">Join the iPhone Beta <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="store-badge" href="#launch"><span class="store-symbol"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><span><small>Coming soon on the</small><strong>App Store</strong></span></a>
+</div>
+<ul class="trust"><li>Free for your first 10 clients</li><li>No account needed</li><li>Works with zero signal</li></ul>
+</div>
+<div class="hero-visual">
+<div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+<div class="phone hero-phone phone-back"><img src="assets/screens/schedule.png" width="1206" height="2622" alt="GroomPad schedule screen"></div>
+<div class="phone hero-phone phone-front"><img src="assets/screens/pet.png" width="1206" height="2622" alt="GroomPad pet profile screen"></div>
+<div class="float-card float-offline"><span class="float-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 3 18 18M2 8.8a15 15 0 0 1 4.2-2.6M10 5.1A15 15 0 0 1 22 8.8M5 12.6a10 10 0 0 1 3-1.8M13 10.7a10 10 0 0 1 6 1.9M8.5 16.2a5 5 0 0 1 5.2-1M12 20h.01"/></svg></span><span><strong>Works with zero signal</strong><small>Your van. Your rules.</small></span></div>
+<div class="float-card float-private"><span class="float-icon dark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span><strong>Your data stays yours</strong><small>On your iPhone + iCloud</small></span></div>
+</div>
+</div>
+</section>
 
-  <div class="card">
-    <h2>Quick FAQ</h2>
-    <p><strong>Where is my client data stored?</strong> Locally on your iPhone and synced privately to your personal Apple iCloud account. We do not operate servers that store your client list or photos.</p>
-    <p><strong>How do I cancel or manage my subscription?</strong> Open iPhone <em>Settings &rarr; Apple ID &rarr; Subscriptions &rarr; GroomPad</em> at least 24 hours before the renewal date.</p>
-    <p><strong>Can I export my data?</strong> Yes. Go to <em>Revenue &rarr; Export CSV</em> inside the app to export your clients and earnings anytime.</p>
-  </div>
+<section class="pain" aria-label="Everyday grooming challenges">
+<div class="container"><p class="kicker pain-kicker">Sound familiar?</p></div>
+<div class="container pain-grid">
+<article class="pain-card"><span class="pain-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 3 18 18M2 8.8a15 15 0 0 1 4.2-2.6M10 5.1A15 15 0 0 1 22 8.8M5 12.6a10 10 0 0 1 3-1.8M13 10.7a10 10 0 0 1 6 1.9M8.5 16.2a5 5 0 0 1 5.2-1M12 20h.01"/></svg></span><div><h2>“No signal, and my notes won’t load”</h2><p>You’re parked on a rural road, the client’s at the door, and the app is spinning instead of showing the gate code or last cut.</p></div></article>
+<article class="pain-card"><span class="pain-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7H5a2 2 0 0 1 0-4h13v4"/><path d="M3 5v14a2 2 0 0 0 2 2h15V7"/><path d="M20 11h-5v5h5"/></svg></span><div><h2>“I pay for a front desk I don’t have”</h2><p>Grooming software runs $29–239/mo, plus per-text SMS fees, for salon features a one-person van never touches.</p></div></article>
+<article class="pain-card"><span class="pain-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18M8 15h3"/></svg></span><div><h2>“They just never rebooked”</h2><p>A dog due at 6 weeks turns into 12, or into another groomer’s regular, because nobody reminded the owner in time.</p></div></article>
+</div>
+</section>
 
-  <footer>
-    <a href="./privacy.html">Privacy Policy</a> &middot;
-    <a href="./terms.html">Terms of Use</a>
-  </footer>
+<section class="section features" id="features">
+<div class="container">
+<div class="section-head">
+<p class="kicker">Made for one-person grooming businesses</p>
+<h2>Everything you need.<br><span>Nothing you don’t.</span></h2>
+<p>From the first pet card to the last tip of the day, GroomPad keeps the essentials close at hand.</p>
+</div>
+<div class="feature-list">
+<article class="feature " id="feature-schedule">
+<div class="feature-copy"><p class="kicker"><span class="feature-num">01</span> Daily schedule</p><h3>Know every stop<br>before you park.</h3><p class="feature-text">Your whole day, right on your iPhone. See gate codes, appointment details, and visit status at a glance — even in a dead zone.</p><ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Daily schedule with gate codes and status</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>No-Show status for missed appointments</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Full access to your records with zero signal</span></li></ul></div>
+<div class="feature-visual tone-peach"><div class="visual-ring"></div><div class="phone "><img src="assets/screens/schedule.png" width="1206" height="2622" alt="GroomPad daily schedule showing appointments, gate codes, and visit statuses"></div></div>
+</article>
+<article class="feature reverse" id="feature-pets">
+<div class="feature-copy"><p class="kicker"><span class="feature-num">02</span> Client & pet cards</p><h3>Remember every pet<br>like it’s your only one.</h3><p class="feature-text">Keep the breed, the right blade, and the haircut they love together in one pet card. No digging through messages while the dog waits on the table.</p><ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Breed and blade/cut notes</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Vaccine badge on each pet card</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Before and after photos with iCloud backup</span></li></ul></div>
+<div class="feature-visual tone-sage"><div class="visual-ring"></div><div class="phone "><img src="assets/screens/pet.png" width="1206" height="2622" alt="Bella’s pet profile with grooming notes, vaccination details, and before and after photos"></div></div>
+</article>
+<article class="feature " id="feature-visits">
+<div class="feature-copy"><p class="kicker"><span class="feature-num">03</span> Visits & reminders</p><h3>Get to the door.<br>Keep clients in the loop.</h3><p class="feature-text">Navigate in one tap, text clients from your own number, and snap before/after photos straight from the visit card. Everything for each stop is in one place.</p><ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>One-tap navigation with Apple Maps</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>SMS reminders from your own number, with no per-SMS fees from GroomPad</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Before/after photos taken right from the visit</span></li></ul></div>
+<div class="feature-visual tone-blue"><div class="visual-ring"></div><div class="phone "><img src="assets/screens/visit.png" width="1206" height="2622" alt="GroomPad visit card with client, pet, address, and grooming details"></div></div>
+</article>
+<article class="feature reverse" id="feature-rebook">
+<div class="feature-copy"><p class="kicker"><span class="feature-num">04</span> One-tap rebooking</p><h3>Finish the groom.<br>Book the next one.</h3><p class="feature-text">The best time to schedule the next visit is when your client is happiest with this one. Rebook four, six, or eight weeks out before you pack up the van.</p><ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>One tap for +4, +6, or +8 weeks</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>SMS reminders to help clients remember</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Next appointment saved to your schedule</span></li></ul></div>
+<div class="feature-visual tone-sand"><div class="visual-ring"></div><div class="phone "><img src="assets/screens/visit_completed.png" width="1206" height="2622" alt="Completed GroomPad visit with one-tap rebooking options for four, six, or eight weeks"></div></div>
+</article>
+<article class="feature " id="feature-earnings">
+<div class="feature-copy"><p class="kicker"><span class="feature-num">05</span> Tips & earnings</p><h3>Good grooms.<br>Clear numbers.</h3><p class="feature-text">Track your tips and earnings without the salon-software overhead. See your monthly totals, and export what you need when it’s time to do the books.</p><ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Tips and earnings tracking</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Monthly totals at a glance</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>CSV export for clients, tips, and taxes with Pro</span></li></ul></div>
+<div class="feature-visual tone-peach"><div class="visual-ring"></div><div class="phone "><img src="assets/screens/revenue.png" width="1206" height="2622" alt="GroomPad revenue screen with monthly earnings and tips"></div></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="gallery-section" id="screenshots" aria-labelledby="gallery-title">
+<div class="container">
+<div class="gallery-head"><div><p class="kicker">A closer look</p><h2 id="gallery-title">Your whole grooming day.<br>One simple app.</h2></div><a class="btn btn-light" href="https://testflight.apple.com/join/J36fgDNC">Try it on your iPhone <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="gallery" tabindex="0" role="region" aria-label="App Store screenshots">
+<figure><img src="assets/app-store/01_schedule.png" width="1290" height="2796" alt="GroomPad — Daily schedule"></figure>
+<figure><img src="assets/app-store/02_pet_profile.png" width="1290" height="2796" alt="GroomPad — Blade notes and before/after photos"></figure>
+<figure><img src="assets/app-store/03_visit.png" width="1290" height="2796" alt="GroomPad — One-tap Maps and SMS reminders"></figure>
+<figure><img src="assets/app-store/04_revenue.png" width="1290" height="2796" alt="GroomPad — Earnings, tips, and CSV export"></figure>
+<figure><img src="assets/app-store/05_paywall.png" width="1290" height="2796" alt="GroomPad — Free and Pro pricing"></figure>
+</div>
+<p class="gallery-hint">Swipe to see more <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></p>
+</div>
+</section>
+
+<section class="section how" id="how-it-works">
+<div class="container">
+<div class="section-head"><p class="kicker">How it works</p><h2>Three steps. <span>Back to grooming.</span></h2><p>No account to create. No complicated setup. Open the app and get started.</p></div>
+<ol class="steps">
+<li><div class="step-top"><span class="step-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v2M19 8v6M16 11h6"/></svg></span><span class="step-num">01</span></div><h3>Add client &amp; pet</h3><p>Save your client’s details, their pet’s breed, and the blade and cut notes you’ll need next time.</p></li>
+<li><div class="step-top"><span class="step-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5h-4L8 8H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-4z"/><circle cx="12" cy="14" r="4"/></svg></span><span class="step-num">02</span></div><h3>Groom &amp; snap before/after</h3><p>Open the visit card, groom your dog, and take before and after photos without leaving the visit.</p></li>
+<li><div class="step-top"><span class="step-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></span><span class="step-num">03</span></div><h3>Rebook in one tap</h3><p>Set the next appointment for 4, 6, or 8 weeks from now. You’ll both know when to meet again.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="section pricing" id="pricing">
+<div class="container">
+<div class="section-head"><p class="kicker">Simple pricing</p><h2>One haircut pays<br>for the <span>whole year.</span></h2><p>Start free. Upgrade when your client list grows.</p></div>
+<div class="price-grid">
+<article class="price-shell"><div class="price-card">
+<div class="price-top"><h3>Free</h3></div>
+<p class="price-desc">Everything you need to get off paper and onto your iPhone.</p>
+<div class="price"><strong>$0</strong><span>/ forever</span></div>
+<p class="monthly">No account needed. Start whenever you’re ready.</p>
+<a class="btn btn-outline btn-block" href="https://testflight.apple.com/join/J36fgDNC">Start for free <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<div class="price-divider"></div>
+<p class="included">Free includes</p>
+<ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Up to 10 clients</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Client and pet cards</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Before/after photos</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Daily schedule and SMS reminders</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>100% offline access</span></li></ul>
+</div></article>
+<article class="price-shell featured"><div class="price-card">
+<div class="price-top"><h3>GroomPad Pro</h3><span class="best">Best value</span></div>
+<p class="price-desc">For groomers ready to welcome more four-legged clients.</p>
+<div class="price"><strong>$79</strong><span>/ year</span><span class="save">Save 26%</span></div>
+<p class="monthly">1 haircut pays for the whole year. Or pay $8.99/month.</p>
+<a class="btn btn-primary btn-block" href="https://testflight.apple.com/join/J36fgDNC">Join the beta <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<p class="trial-note">14-day free trial · Cancel anytime</p>
+<div class="price-divider"></div>
+<p class="included">Everything in Free, plus</p>
+<ul class="checks"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Unlimited clients, pets, and appointments</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>Unlimited before &amp; after photos, backed up to iCloud</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><span>CSV export for clients, tips, and taxes</span></li></ul>
+</div></article>
+</div>
+<p class="pricing-note">Pro is available for $79/year or $8.99/month. Start your 14-day free trial and cancel anytime.</p>
+</div>
+</section>
+
+<section class="section compare" id="compare">
+<div class="container compare-grid">
+<div class="compare-copy"><p class="kicker">Less software. More grooming.</p><h2>Built for your van.<br><span>Not a front desk.</span></h2><p>You don’t need a multi-stylist salon system to run a great solo grooming business.</p></div>
+<div class="table-wrap">
+<table>
+<caption class="sr-only">GroomPad compared with typical salon software</caption>
+<thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col" class="us">GroomPad</th><th scope="col">Typical salon software</th></tr></thead>
+<tbody>
+<tr><th scope="row">Price</th><td class="us"><strong>Free, or $79/year</strong></td><td>$29–239/month</td></tr>
+<tr><th scope="row">Works offline</th><td class="us"><strong>Yes, 100%</strong></td><td>Often needs a connection</td></tr>
+<tr><th scope="row">SMS fees</th><td class="us"><strong>No extra fees</strong></td><td>May charge per SMS</td></tr>
+<tr><th scope="row">Setup time</th><td class="us"><strong>Minutes, no account</strong></td><td>Account setup and onboarding</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="section faq" id="faq">
+<div class="container faq-grid">
+<div><p class="kicker">FAQ</p><h2>Good questions.<br><span>Straight answers.</span></h2><p class="faq-contact">Anything else? <a href="mailto:support@groompad.app">Email our team</a>.</p></div>
+<div class="faq-list">
+<details open><summary>Does GroomPad really work offline?<span class="faq-plus"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Yes. GroomPad is built to work 100% offline. Your client and pet cards, photos, and schedule are stored on your iPhone, so you can keep working in dead zones or Airplane Mode. Sending SMS and using Apple Maps may still need a connection.</p></details>
+<details><summary>Where is my data stored? How does iCloud work?<span class="faq-plus"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Your records stay on your iPhone and can be backed up to your own private Apple iCloud when iCloud backup is enabled. You don’t need to create a GroomPad account, and we don’t sell your client data. Read our <a href="/privacy.html">Privacy Policy</a> for details.</p></details>
+<details><summary>Is GroomPad available on Android?<span class="faq-plus"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>GroomPad is iPhone only for now. You can try it today through the public TestFlight beta, with the App Store release coming soon.</p></details>
+<details><summary>What happens after I reach 10 clients?<span class="faq-plus"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>The Free plan includes up to 10 clients. To add more, upgrade to GroomPad Pro for unlimited clients and appointments, plus CSV export for clients, tips, and taxes. Start with a 14-day free trial.</p></details>
+<details><summary>Can I cancel anytime?<span class="faq-plus"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Yes. Cancel anytime in your iPhone Settings by tapping your name, then Subscriptions, then GroomPad. To avoid being charged, cancel at least 24 hours before your trial or current billing period ends. Canceling doesn’t delete your existing client cards.</p></details>
+</div>
+</div>
+</section>
+
+<section class="final-section" aria-labelledby="final-title">
+<div class="container"><div class="final">
+<div class="final-ring ring-a"></div><div class="final-ring ring-b"></div>
+<img class="final-icon" src="assets/icon.png" width="80" height="80" alt="">
+<p class="kicker">Public iPhone beta</p>
+<h2 id="final-title">Less admin.<br>More good dogs.</h2>
+<p>Take GroomPad along on your next grooming day.<br class="desktop-br"> Free for your first 10 clients, with no account needed.</p>
+<a class="btn btn-dark btn-lg" href="https://testflight.apple.com/join/J36fgDNC">Join the iPhone Beta <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<span class="final-small">Join through Apple TestFlight</span>
+</div></div>
+</section>
+
+<section class="launch" id="launch">
+<div class="container launch-inner">
+<div><h2>Get notified when GroomPad hits the App Store</h2><p>Leave your email and we’ll let you know when it’s live.</p></div>
+<div class="signup-wrap">
+<a class="btn btn-dark" href="mailto:support@groompad.app?subject=Notify%20me%20when%20GroomPad%20launches&amp;body=Please%20let%20me%20know%20when%20GroomPad%20is%20on%20the%20App%20Store.">Email me at launch <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<p class="signup-note">Or join the iPhone beta right now via TestFlight.</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-top">
+<div><a class="brand" href="#top"><img src="assets/icon.png" width="40" height="40" alt=""><span>GroomPad</span></a><p>Offline Pet Cards &amp; Schedule.<br>Made for solo and mobile dog groomers.</p></div>
+<div class="footer-links"><div><h3>Explore</h3><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div><div><h3>Get in touch</h3><a href="mailto:support@groompad.app">support@groompad.app</a><a href="https://testflight.apple.com/join/J36fgDNC">Join the TestFlight beta</a></div></div>
+</div>
+<div class="footer-bottom"><p>© 2026 GroomPad</p><div><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div></div>
+</div>
+</footer>
+
 </body>
 </html>
