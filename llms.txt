@@ -1,0 +1,29 @@
+# GroomPad
+
+> GroomPad is an offline iPhone CRM and scheduler for solo and mobile dog groomers. No GroomPad account is needed.
+
+GroomPad is built to work 100% offline. Client and pet cards, photos, and the schedule are stored on your iPhone. Sending SMS and using Apple Maps may still need a connection.
+
+## Features
+
+- Daily schedule with gate codes, appointment details, and visit status
+- Client and pet cards with before and after photos, breed details, and blade/cut notes
+- One-tap rebooking for +4, +6, or +8 weeks
+- SMS reminders sent from your own number, with no per-SMS fees from GroomPad
+- Tips and earnings tracking with monthly totals
+- Optional backup to your own private Apple iCloud
+
+## Pricing
+
+- Free: $0 for up to 10 clients
+- GroomPad Pro: $8.99/month or $79/year, with a 14-day free trial. Adds unlimited clients, pets, appointments, and before/after photos backed up to iCloud, plus CSV export for clients, tips, and taxes.
+
+## Availability
+
+GroomPad is currently in public beta on TestFlight. The App Store release is coming soon.
+
+- [GroomPad website](https://groompad.app/)
+- [Join the iPhone beta on TestFlight](https://testflight.apple.com/join/J36fgDNC)
+- [Privacy Policy](https://groompad.app/privacy.html)
+- [Terms](https://groompad.app/terms.html)
+- Support: support@groompad.app
