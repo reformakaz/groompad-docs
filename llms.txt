@@ -16,7 +16,7 @@ GroomPad is built to work 100% offline. Client and pet cards, photos, and the sc
 ## Pricing
 
 - Free: $0 for up to 10 clients
-- GroomPad Pro: $8.99/month or $79/year, with a 14-day free trial. Adds unlimited clients, pets, appointments, and before/after photos backed up to iCloud, plus CSV export for clients, tips, and taxes.
+- GroomPad Pro: $8.99/month or $79/year. The 14-day free trial is available on the annual plan only. Adds unlimited clients, pets, appointments, and before/after photos backed up to iCloud, plus CSV export for clients, tips, and taxes.
 
 ## Guides
 
